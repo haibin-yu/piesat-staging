@@ -29,6 +29,11 @@
       "aiCited": 708,
       "aiHitRate": 0.25,
       "probedTotal": 52
+    },
+    {
+      "month": "2026-11",
+      "aiHitRate": 0.356,
+      "probedTotal": 73
     }
   ]
 }
